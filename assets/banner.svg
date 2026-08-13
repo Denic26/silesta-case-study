@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" width="1200" height="420" role="img" aria-label="Silesta — платформа онлайн-записи для салонов красоты">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#241A22"/>
+      <stop offset="100%" stop-color="#33232F"/>
+    </linearGradient>
+    <radialGradient id="glowRose" cx="50%" cy="50%">
+      <stop offset="0%" stop-color="#C97B88" stop-opacity="0.42"/>
+      <stop offset="65%" stop-color="#C97B88" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowGold" cx="50%" cy="50%">
+      <stop offset="0%" stop-color="#B98A46" stop-opacity="0.30"/>
+      <stop offset="65%" stop-color="#B98A46" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="cardHead" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#241A22"/>
+      <stop offset="100%" stop-color="#3B2836"/>
+    </linearGradient>
+    <clipPath id="round"><rect width="1200" height="420" rx="14"/></clipPath>
+  </defs>
+
+  <g clip-path="url(#round)">
+    <rect width="1200" height="420" fill="url(#bg)"/>
+    <circle cx="1010" cy="60" r="300" fill="url(#glowRose)"/>
+    <circle cx="150" cy="400" r="290" fill="url(#glowGold)"/>
+
+    <!-- левая колонка -->
+    <g transform="translate(72, 96)">
+      <g transform="translate(0, 0)">
+        <circle cx="5" cy="-5" r="4" fill="#B98A46"/>
+        <text x="20" y="0" font-family="system-ui, -apple-system, Segoe UI, sans-serif"
+              font-size="14" font-weight="600" letter-spacing="2.4" fill="#CBAEB6">ОНЛАЙН-ЗАПИСЬ ДЛЯ САЛОНОВ</text>
+      </g>
+
+      <text x="0" y="86" font-family="Georgia, 'Times New Roman', serif" font-size="82" fill="#FBF3EC">Silesta</text>
+
+      <text x="0" y="134" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="20" fill="#D9C9CE">
+        Салон принимает записи сам — пока мастера работают
+      </text>
+
+      <g font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="14" font-weight="600">
+        <g transform="translate(0, 172)">
+          <rect width="176" height="34" rx="17" fill="#C97B88" fill-opacity="0.16" stroke="#C97B88" stroke-opacity="0.45"/>
+          <text x="88" y="22" text-anchor="middle" fill="#F0D7DC">Страница записи</text>
+        </g>
+        <g transform="translate(188, 172)">
+          <rect width="150" height="34" rx="17" fill="#B98A46" fill-opacity="0.16" stroke="#B98A46" stroke-opacity="0.45"/>
+          <text x="75" y="22" text-anchor="middle" fill="#EBD8B6">Календарь</text>
+        </g>
+        <g transform="translate(350, 172)">
+          <rect width="140" height="34" rx="17" fill="#7C8B6F" fill-opacity="0.18" stroke="#7C8B6F" stroke-opacity="0.5"/>
+          <text x="70" y="22" text-anchor="middle" fill="#D8E2CE">Подписки</text>
+        </g>
+      </g>
+
+      <text x="0" y="252" font-family="ui-monospace, 'Cascadia Code', Consolas, monospace" font-size="13.5" fill="#9E8790">
+        NestJS · PostgreSQL · Prisma · PWA · Docker
+      </text>
+    </g>
+
+    <!-- макет страницы записи -->
+    <g transform="translate(790, 74) rotate(-2 150 136)">
+      <rect x="0" y="0" width="300" height="272" rx="22" fill="#FFFFFF"/>
+      <rect x="18" y="18" width="90" height="11" rx="5.5" fill="#241A22"/>
+      <rect x="212" y="19" width="70" height="9" rx="4.5" fill="#D9CFC7"/>
+
+      <rect x="18" y="44" width="264" height="74" rx="13" fill="url(#cardHead)"/>
+      <text x="34" y="98" font-family="Georgia, serif" font-style="italic" font-size="19" fill="#F4EDE6">Онлайн-запись</text>
+
+      <g font-family="system-ui, sans-serif" font-size="10.5" font-weight="600">
+        <rect x="18" y="130" width="66" height="24" rx="12" fill="#F6E7EA"/>
+        <text x="51" y="146" text-anchor="middle" fill="#8F4152">Волосы</text>
+        <rect x="90" y="130" width="58" height="24" rx="12" fill="#EBEFE3"/>
+        <text x="119" y="146" text-anchor="middle" fill="#48522F">Ногти</text>
+        <rect x="154" y="130" width="58" height="24" rx="12" fill="#F3E9DA"/>
+        <text x="183" y="146" text-anchor="middle" fill="#7C5A28"/>
+        <text x="183" y="146" text-anchor="middle" fill="#7C5A28">Брови</text>
+      </g>
+
+      <g font-family="ui-monospace, Consolas, monospace" font-size="11.5" font-weight="700">
+        <rect x="18" y="166" width="80" height="30" rx="9" fill="#FFFFFF" stroke="#E9DFD6"/>
+        <text x="58" y="186" text-anchor="middle" fill="#241A22">10:00</text>
+        <rect x="106" y="166" width="80" height="30" rx="9" fill="#7C8B6F"/>
+        <text x="146" y="186" text-anchor="middle" fill="#FFFFFF">12:30</text>
+        <rect x="194" y="166" width="80" height="30" rx="9" fill="#FFFFFF" stroke="#E9DFD6"/>
+        <text x="234" y="186" text-anchor="middle" fill="#241A22">15:00</text>
+      </g>
+
+      <rect x="18" y="212" width="264" height="38" rx="19" fill="#C97B88"/>
+      <text x="150" y="236" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13" font-weight="700" fill="#3D1520">Записаться</text>
+    </g>
+  </g>
+</svg>

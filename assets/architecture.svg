@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 440" width="1160" height="440" role="img" aria-label="Схема архитектуры Silesta">
+  <defs>
+    <linearGradient id="plum" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#241A22"/><stop offset="100%" stop-color="#3B2836"/>
+    </linearGradient>
+    <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#B3A0A8"/>
+    </marker>
+  </defs>
+
+  <rect width="1160" height="440" rx="14" fill="#FBF6F1"/>
+
+  <g font-family="system-ui, -apple-system, Segoe UI, sans-serif">
+
+    <!-- зоны -->
+    <rect x="24" y="66" width="252" height="316" rx="14" fill="#F3E9EC" stroke="#E4D2D7"/>
+    <text x="150" y="94" text-anchor="middle" font-size="12" font-weight="700" letter-spacing="1.6" fill="#8F4152">ПОЛЬЗОВАТЕЛИ</text>
+
+    <rect x="316" y="66" width="230" height="316" rx="14" fill="#F3EDE1" stroke="#E6D9C2"/>
+    <text x="431" y="94" text-anchor="middle" font-size="12" font-weight="700" letter-spacing="1.6" fill="#7C5A28">ПЕРИМЕТР</text>
+
+    <rect x="586" y="66" width="284" height="316" rx="14" fill="#EDF0E7" stroke="#D8E0CB"/>
+    <text x="728" y="94" text-anchor="middle" font-size="12" font-weight="700" letter-spacing="1.6" fill="#48522F">ПРИЛОЖЕНИЕ</text>
+
+    <rect x="910" y="66" width="226" height="316" rx="14" fill="#F1EFF3" stroke="#DFD8E4"/>
+    <text x="1023" y="94" text-anchor="middle" font-size="12" font-weight="700" letter-spacing="1.6" fill="#5B4668">ВНЕШНИЕ СЕРВИСЫ</text>
+
+    <!-- пользователи -->
+    <g>
+      <rect x="48" y="116" width="204" height="66" rx="11" fill="#FFFFFF" stroke="#E4D2D7"/>
+      <circle cx="76" cy="149" r="13" fill="#F6E7EA"/>
+      <text x="76" y="154" text-anchor="middle" font-size="13" fill="#8F4152">К</text>
+      <text x="100" y="145" font-size="14.5" font-weight="600" fill="#241A22">Клиент салона</text>
+      <text x="100" y="164" font-size="12" fill="#7A6A73">страница записи</text>
+    </g>
+    <g>
+      <rect x="48" y="196" width="204" height="66" rx="11" fill="#FFFFFF" stroke="#E4D2D7"/>
+      <circle cx="76" cy="229" r="13" fill="#EBEFE3"/>
+      <text x="76" y="234" text-anchor="middle" font-size="13" fill="#48522F">С</text>
+      <text x="100" y="225" font-size="14.5" font-weight="600" fill="#241A22">Салон</text>
+      <text x="100" y="244" font-size="12" fill="#7A6A73">кабинет · PWA</text>
+    </g>
+    <g>
+      <rect x="48" y="276" width="204" height="66" rx="11" fill="#FFFFFF" stroke="#E4D2D7"/>
+      <circle cx="76" cy="309" r="13" fill="#F3E9DA"/>
+      <text x="76" y="314" text-anchor="middle" font-size="13" fill="#7C5A28">В</text>
+      <text x="100" y="305" font-size="14.5" font-weight="600" fill="#241A22">Владелец</text>
+      <text x="100" y="324" font-size="12" fill="#7A6A73">панель сервиса</text>
+    </g>
+
+    <!-- периметр -->
+    <g>
+      <rect x="340" y="140" width="182" height="78" rx="11" fill="#FFFFFF" stroke="#E6D9C2"/>
+      <text x="431" y="170" text-anchor="middle" font-size="14.5" font-weight="600" fill="#241A22">Cloudflare Tunnel</text>
+      <text x="431" y="190" text-anchor="middle" font-size="12" fill="#7A6A73">HTTPS, без белого IP</text>
+      <text x="431" y="207" text-anchor="middle" font-size="12" fill="#7A6A73">и проброса портов</text>
+    </g>
+    <g>
+      <rect x="340" y="240" width="182" height="70" rx="11" fill="#FFFFFF" stroke="#E6D9C2"/>
+      <text x="431" y="268" text-anchor="middle" font-size="14.5" font-weight="600" fill="#241A22">nginx</text>
+      <text x="431" y="288" text-anchor="middle" font-size="12" fill="#7A6A73">статика и прокси API</text>
+    </g>
+
+    <!-- приложение -->
+    <g>
+      <rect x="612" y="132" width="232" height="94" rx="12" fill="url(#plum)"/>
+      <text x="728" y="166" text-anchor="middle" font-size="16" font-weight="600" fill="#FBF3EC">NestJS API</text>
+      <text x="728" y="188" text-anchor="middle" font-size="12.5" fill="#CBAEB6">89 эндпоинтов · JWT · роли</text>
+      <text x="728" y="208" text-anchor="middle" font-size="12.5" fill="#CBAEB6">мультиарендность по salonId</text>
+    </g>
+    <g>
+      <rect x="612" y="250" width="232" height="86" rx="12" fill="#FFFFFF" stroke="#D8E0CB"/>
+      <ellipse cx="728" cy="278" rx="30" ry="9" fill="#EDF0E7" stroke="#C8D3B6"/>
+      <path d="M698 278 v16 a30 9 0 0 0 60 0 v-16" fill="#EDF0E7" stroke="#C8D3B6"/>
+      <text x="728" y="318" text-anchor="middle" font-size="14.5" font-weight="600" fill="#241A22">PostgreSQL</text>
+      <text x="728" y="334" text-anchor="middle" font-size="12" fill="#7A6A73">20 моделей · Prisma</text>
+    </g>
+
+    <!-- внешние -->
+    <g>
+      <rect x="934" y="140" width="178" height="70" rx="11" fill="#FFFFFF" stroke="#DFD8E4"/>
+      <text x="1023" y="170" text-anchor="middle" font-size="14.5" font-weight="600" fill="#241A22">SMS-шлюз</text>
+      <text x="1023" y="190" text-anchor="middle" font-size="12" fill="#7A6A73">напоминания о визите</text>
+    </g>
+    <g>
+      <rect x="934" y="238" width="178" height="70" rx="11" fill="#FFFFFF" stroke="#DFD8E4"/>
+      <text x="1023" y="268" text-anchor="middle" font-size="14.5" font-weight="600" fill="#241A22">SMTP</text>
+      <text x="1023" y="288" text-anchor="middle" font-size="12" fill="#7A6A73">восстановление пароля</text>
+    </g>
+
+    <!-- связи -->
+    <g stroke="#B3A0A8" stroke-width="1.6" fill="none" marker-end="url(#ar)">
+      <path d="M252 149 C296 149 300 179 336 179"/>
+      <path d="M252 229 C296 229 300 179 336 179"/>
+      <path d="M252 309 C296 309 300 200 336 195"/>
+      <path d="M431 218 L431 236"/>
+      <path d="M522 275 C560 275 570 182 608 179"/>
+      <path d="M728 226 L728 246"/>
+      <path d="M844 168 L930 172"/>
+      <path d="M844 190 C890 190 900 250 930 264"/>
+    </g>
+
+    <text x="580" y="412" text-anchor="middle" font-size="12.5" fill="#7A6A73">
+      Docker Compose на собственном сервере · миграции при старте контейнера · ночной бэкап базы
+    </text>
+  </g>
+</svg>
